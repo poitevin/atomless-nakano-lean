@@ -1,0 +1,11 @@
+name = "gurarij_banach_lattice"
+version = "0.1.0"
+defaultTargets = ["GurarijBanachLattice"]
+
+[[require]]
+name = "mathlib"
+path = "../mathlib"
+
+[[lean_lib]]
+name = "GurarijBanachLattice"
+

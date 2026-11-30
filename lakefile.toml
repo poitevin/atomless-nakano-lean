@@ -1,0 +1,14 @@
+name = "atomless_nakano"
+version = "0.1.0"
+defaultTargets = ["AtomlessNakano"]
+
+[[require]]
+name = "continuous_logic"
+path = "vendor/continuous_logic"
+
+[[require]]
+name = "gurarij_banach_lattice"
+path = "vendor/gurarij_banach_lattice"
+
+[[lean_lib]]
+name = "AtomlessNakano"

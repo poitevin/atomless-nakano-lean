@@ -1,0 +1,89 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "type": "path",
+      "scope": "",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inherited": false,
+      "dir": "../mathlib",
+      "configFile": "lakefile.lean"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../plausible",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../LeanSearchClient",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../importGraph",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../proofwidgets",
+      "configFile": "lakefile.lean"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../aesop",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../Qq",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover-community",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../batteries",
+      "configFile": "lakefile.toml"
+    },
+    {
+      "type": "path",
+      "scope": "leanprover",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inherited": true,
+      "dir": "../Cli",
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "continuous_logic",
+  "lakeDir": ".lake"
+}

@@ -1,0 +1,13 @@
+name = "continuous_logic"
+version = "0.1.0"
+defaultTargets = ["ContinuousLogic", "Nakano"]
+
+[[require]]
+name = "mathlib"
+path = "../mathlib"
+
+[[lean_lib]]
+name = "ContinuousLogic"
+
+[[lean_lib]]
+name = "Nakano"

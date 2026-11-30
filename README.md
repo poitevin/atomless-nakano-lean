@@ -39,3 +39,9 @@ The characterization uses `propext`, `Classical.choice`, and `Quot.sound`.
 The presentation uses a strictly localizable atomless measure space and an
 isomorphism preserving the norm and modular predicates. The characterization
 assumes complete ball sorts and `2^s ≤ k₀`.
+
+## License
+
+The companion and the bundled research code in `vendor/continuous_logic`
+and `vendor/gurarij_banach_lattice` use the [Apache License 2.0](LICENSE).
+Other vendored dependencies retain the license notices in their own directories.

@@ -1,3 +1,4 @@
+import Mathlib.Tactic.DeriveCountable
 import Nakano.ContinuousLogic.WeightedDefect
 
 /-!

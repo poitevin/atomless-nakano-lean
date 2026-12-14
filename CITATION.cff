@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the release of the Lean companion that you used."
+title: "Lean companion to Explicit axioms for atomless Nakano lattices"
+type: software
+authors:
+  - family-names: Poitevin
+    given-names: Pedro
+version: "0.1.1"
+repository-code: "https://github.com/poitevin/atomless-nakano-lean"
+url: "https://github.com/poitevin/atomless-nakano-lean/releases/tag/v0.1.1"

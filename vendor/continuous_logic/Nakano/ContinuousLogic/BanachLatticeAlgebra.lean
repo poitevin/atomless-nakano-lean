@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Group.MinimalAxioms
 import Nakano.ContinuousLogic.BanachLatticeOperations
 
 /-!

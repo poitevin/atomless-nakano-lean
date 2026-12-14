@@ -1,3 +1,5 @@
+import Mathlib.Topology.Order.Lattice
+import Mathlib.Topology.UniformSpace.HeineCantor
 import ContinuousLogic.TruthValue
 
 /-!

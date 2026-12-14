@@ -1,3 +1,4 @@
+import Mathlib.Topology.MetricSpace.Isometry
 import ContinuousLogic.FormulaContinuity
 
 /-!

@@ -1,3 +1,5 @@
+import Mathlib.Data.Rat.Encodable
+import Mathlib.Tactic.DeriveCountable
 import Nakano.ContinuousLogic.ComponentTerms
 import ContinuousLogic.UniversalTheory
 import ContinuousLogic.Theory

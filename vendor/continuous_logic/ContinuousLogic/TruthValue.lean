@@ -1,3 +1,4 @@
+import Mathlib.Topology.UnitInterval
 import ContinuousLogic.UniformContinuity
 
 /-!

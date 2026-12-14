@@ -1,3 +1,6 @@
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.Order.Module.Basic
+import Mathlib.Tactic.Module
 import Nakano.ContinuousLogic.ManyBall
 import ContinuousLogic.Syntax.Formula
 

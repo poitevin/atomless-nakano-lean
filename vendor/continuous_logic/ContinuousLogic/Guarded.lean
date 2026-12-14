@@ -1,3 +1,4 @@
+import Mathlib.Tactic.FinCases
 import ContinuousLogic.UniversalTheory
 import ContinuousLogic.Syntax.Countable
 
